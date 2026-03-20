@@ -1,0 +1,22 @@
+[
+    {
+        "title": "DJI Mavic 3",
+        "price": "362 000 ₽",
+        "image": "img/drpnes.jpg"
+    },
+    {
+        "title": "DJI AIR 2S",
+        "price": "129 000 ₽",
+        "image": "img/ren.jpg"
+    },
+    {
+        "title": "DJI Mini 2",
+        "price": "49 000 ₽",
+        "image": "img/wal.jpg"
+    },
+    {
+        "title": "DJI Inspire 2",
+        "price": "1 239 000 ₽",
+        "image": "img/white.jpg"
+    }
+]
